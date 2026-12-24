@@ -28,46 +28,45 @@ The code is not React, so ideas and logic carry over rather than files.
 - Lock design in `js/core/lock.js`
 - Backup and erase flow in `js/settings.js`
 
+## Scope decisions (24 December 2026)
+
+- TULIA is for one person. Community, moderation, registration and nicknames are removed.
+- Vercel is the host, replacing the "no Vercel" rule in the first brief.
+
 ## Conflicts and how to avoid them
 
 | Conflict | Decision |
 |---|---|
-| Life OS uses the repo root and is live | Leave it untouched. TULIA goes in new `frontend/` and `backend/` folders |
-| The brief says to use the existing database, but it only exists on one phone | It cannot hold accounts or a community. Use Django models: SQLite in development, PostgreSQL when hosted |
-| GitHub Pages serves files only and cannot run Django | Accounts, community and AI need a server. See "Hosting" |
-| The Life OS service worker controls everything under `/consistency/` | If TULIA is ever served from the same Pages site, change that worker first or it will answer with Life OS |
-| Tailwind resets could affect Life OS | Separate build, separate HTML page, nothing shared |
-| The repository is public | Secrets stay in environment variables. No real user data, database files or exports in git |
+| Life OS uses the repo root and is live on GitHub Pages | Leave it untouched. TULIA goes in a new `tulia/` folder, and Vercel uses that folder as its root |
+| Every push to `main` also redeploys Life OS | Harmless, because the Pages workflow copies only Life OS files |
+| The repository is public | Secrets go in Vercel environment variables. No personal data or backups in git |
 
-## Proposed structure
+## Recommended design (waiting for approval)
+
+One person on one phone does not need accounts or a shared database, so the recommendation is to drop Django:
 
 ```
 index.html css/ js/ icons/ sw.js     Life OS, unchanged
-frontend/   React, Vite, JavaScript, Tailwind, Framer Motion, Recharts
-backend/    Django, Django REST Framework
-  accounts/ recovery/ analytics/ companion/ learning/ community/
-design/     mockups, screenshots, design system
-docs/       this file, plan, API reference
+tulia/
+  src/        React, Vite, JavaScript, Tailwind, Framer Motion, Recharts
+  api/        one small Vercel function for the AI companion
+design/       mockups, screenshots, design system
+docs/         this file, plan, API reference
 ```
+
+| | Phone only (recommended) | Django and PostgreSQL |
+|---|---|---|
+| Where the record lives | On the phone, as in Life OS | On a hosted database |
+| Sign in | PIN lock | Password for one account |
+| Works with no signal | Yes, except AI chat | Only with extra work |
+| Use on several devices | By moving a backup file | Yes |
+| If the phone is lost | Restore the last exported backup | Data is still on the server |
+| To run | Vercel | Vercel and a separate database service |
 
 ## Privacy and safety
 
-This is sensitive data, so these are requirements:
-
-- Nickname shown everywhere, email never shown to other people
-- Data download and full account deletion
-- AI calls go through the backend, so the key never reaches the browser. The user chooses whether the companion sees patterns
-- Messages suggesting danger get urgent-help information from fixed rules, not from the AI alone
-- Adults only. Posts are reviewed before they appear, and can be reported
-- Discreet notification text
-
-## Hosting: open decision
-
-The brief rules out Vercel and other hosts. The owner asked on 24 December 2026 whether Vercel could be used after all.
-
-| Option | Result |
-|---|---|
-| GitHub only | Source is on GitHub, the full app runs on a computer |
-| Vercel plus PostgreSQL | React and Django both hosted. The database is a separate service |
-
-The code will read its settings from environment variables, so either option works without a rewrite.
+- The AI key stays in the Vercel function and never reaches the browser
+- The function needs a private passcode, because its address is public and anyone could otherwise use up the AI credit
+- Chat text goes to the AI provider. Patterns are included only if the setting is on
+- Messages suggesting danger show urgent help from fixed rules, not from the AI alone
+- Notification text is discreet

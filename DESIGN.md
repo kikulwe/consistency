@@ -6,17 +6,17 @@
 - Pictures: `design/screenshots/`
 - Tokens and fonts: `design/design-system/` (`tokens.css`, `tokens.json`, `components.md`)
 
-People, posts and figures in the mockups are made-up sample data.
+TULIA is a private app for one person. There is no community, sign-up or public profile. Figures in the mockups are made-up sample data.
 
 ## The idea
 
-*Tulia* is Swahili for settle down. The one signature graphic is a circle of water: rough at the start, still at the end. It is the logo, the progress orb, the milestone art, the breathing guide and the avatar. Wave height carries meaning: the more settled days, the flatter the lines. Everything around it stays plain.
+*Tulia* is Swahili for settle down. The one signature graphic is a circle of water: rough at the start, still at the end. It is the logo, the progress orb, the milestone art, the breathing guide and the profile picture. Wave height carries meaning: the more settled days, the flatter the lines. Everything around it stays plain.
 
 Three rules follow from the subject:
 
 1. **Green is yours, purple is support.** Green marks progress and main actions. Purple marks SOS, breathing and the companion. SOS is never red, because an alarm colour adds stress.
 2. **A slip does not erase anything.** The current run restarts. Total calm days, badges and history stay.
-3. **No unproven claims.** No success rates, "brain rewiring" or medical promises. Lessons list their sources and reviewer.
+3. **No unproven claims.** No success rates, "brain rewiring" or medical promises. Lessons list their sources.
 
 ## Colour
 
@@ -61,7 +61,7 @@ Familjen Grotesk for headings and large numbers, Figtree for everything else. Bo
 |---|---|
 | Under 600 | One column, bottom bar with SOS in the centre |
 | 600 to 1023 | One centred column, at most 480 px wide, same bottom bar |
-| 1024 and up | Side menu replaces the bottom bar, SOS stays pinned in it. Home, Patterns, Learn and Community use two columns. See mockup 20 |
+| 1024 and up | Side menu replaces the bottom bar, SOS stays pinned in it. Home, Patterns and Learn use two columns. See mockup 18 |
 
 Onboarding, SOS, Breathing and Article stay a single centred column at every width. Text can grow to 200% without clipping because no card has a fixed height.
 
@@ -70,7 +70,7 @@ Onboarding, SOS, Breathing and Article stay a single centred column at every wid
 | # | Screen | Layout | Main interactions |
 |---|---|---|---|
 | 1 | Splash | Mark, name, tagline | Moves on by itself: Welcome if new, Home if signed in |
-| 2 | Welcome | Mark, promise, three facts, two buttons | Get started, sign in |
+| 2 | Welcome | Mark, promise, three facts, two buttons | Get started, restore a backup |
 | 3 | Questionnaire | Step bar, one choice list, trigger chips | Any question can be skipped |
 | 4 | Goals | Selectable cards, own-words box | Up to three goals. The text returns on SOS |
 | 5 | Plan | Daily, urge and stage cards | Adjust or start |
@@ -83,11 +83,11 @@ Onboarding, SOS, Breathing and Article stay a single centred column at every wid
 | 12 | Companion | Chat, action card, quick replies | Labelled as an AI. Risk messages lead to urgent help |
 | 13 | Learn | Feature, lessons, audio, challenges | Filter chips scroll sideways |
 | 14 | Article | Cover, text, practice, mark as read | Save, listen |
-| 15 | Community | Filter chips, posts | Write, support, report |
-| 16 | Post | Post, replies, reply box | Reply, report, support |
-| 17 | Challenges | Active, available, finished | Join, daily tick |
-| 18 | Profile | Nickname, totals, reason, goals | Links to plan, badges, patterns |
-| 19 | Settings | Privacy, reminders, accessibility, account | Lock, download data, delete account |
-| 20 | Home, wide | Side menu and two columns | Same as Home |
+| 15 | Challenges | Active, available, finished | Join, daily tick |
+| 16 | Profile | Day count, totals, reason, goals | Links to plan, badges, patterns |
+| 17 | Settings | Privacy, reminders, accessibility, your data | Lock, export, restore, erase |
+| 18 | Home, wide | Side menu and two columns | Same as Home |
 
-Still to be drawn in the same components: sign in, register, password reset, check-in form, slip form, write a post, moderation queue.
+Bottom bar: Home, Journey, SOS, Learn, Talk.
+
+Still to be drawn in the same components: PIN lock, check-in form, slip form, distraction list.

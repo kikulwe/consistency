@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TULIA mockup: Splash</title>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<style>
+body{margin:0;background:#08090D}
+a{color:#36C98F}a:hover{color:#5BDDA9}
+::placeholder{color:#969CAE;opacity:1}
+:focus-visible{outline:3px solid #B7A0FF;outline-offset:2px}
+body{display:flex;justify-content:center}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50px)}}
+@keyframes breathe{0%,100%{transform:scale(.78)}29%,57%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 0 32px 56px; background: #08090D; color: #F2F4F8; font-family: Figtree, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; text-align: center">
+<div style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px">
+<svg width="208" height="208" viewBox="0 0 200 200" role="img" aria-label="TULIA mark: a circle of water, rough at the top and still at the bottom">
+<defs><clipPath id="m"><circle cx="100" cy="100" r="96"></circle></clipPath><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9166FF"></stop><stop offset="1" stop-color="#36C98F"></stop></linearGradient></defs>
+<circle cx="100" cy="100" r="96" fill="#10131A"></circle>
+<g clip-path="url(#m)" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round">
+<path stroke="#9166FF" d="M0 34q12.5 -26 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#8574F3" d="M0 58q12.5 -20 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#7488E0" d="M0 82q12.5 -14 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#619CCA" d="M0 105q12.5 -9 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#50AEB4" d="M0 127q12.5 -5 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#42BD9F" d="M0 149q12.5 -2 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0"></path>
+<path stroke="#36C98F" d="M0 171h200"></path>
+</g>
+</svg>
+<h1 style="margin: 0; font-family: 'Familjen Grotesk', system-ui, sans-serif; font-size: 52px; line-height: 1; font-weight: 700; letter-spacing: 0.06em">TULIA</h1>
+</div>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #B4B9C8">Take Back Control.<br>Become Yourself Again.</p>
+</div>
+</body>
+</html>

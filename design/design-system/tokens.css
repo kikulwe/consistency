@@ -1,0 +1,53 @@
+@font-face{font-family:"Familjen Grotesk";src:url("fonts/familjen-grotesk.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Figtree";src:url("fonts/figtree.woff2") format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --font-display:"Familjen Grotesk",system-ui,sans-serif;
+  --font-body:"Figtree",system-ui,sans-serif;
+  --color-background:#08090D;
+  --color-card:#151720;
+  --color-raised:#1D202C;
+  --color-line:#262A37;
+  --color-water:#10131C;
+  --color-primary:#36C98F;
+  --color-on-primary:#04140D;
+  --color-primary-deep:#163A2C;
+  --color-primary-tint:#7FE3BC;
+  --color-secondary:#9166FF;
+  --color-on-secondary:#0A0418;
+  --color-secondary-deep:#2A2145;
+  --color-secondary-text:#B7A0FF;
+  --color-text:#F2F4F8;
+  --color-text-2:#B4B9C8;
+  --color-text-3:#969CAE;
+  --color-danger-text:#FFA9A0;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-6:24px;
+  --space-8:32px;
+  --radius-chip:22px;
+  --radius-control:14px;
+  --radius-button:18px;
+  --radius-card:22px;
+  --radius-nav:24px;
+  --radius-round:50%;
+  --size-touch:44px;
+  --size-button:54px;
+  --size-sos-button:66px;
+  --size-content-max:480px;
+  --text-display:76px;
+  --text-h1-large:38px;
+  --text-h1:30px;
+  --text-h2:19px;
+  --text-reading:17px;
+  --text-body:16px;
+  --text-small:14px;
+  --text-nav:12px;
+  --motion-press:120ms;
+  --motion-screen:240ms;
+  --motion-ring:900ms;
+  --motion-drift:7s;
+  --motion-breathe:14s;
+}
